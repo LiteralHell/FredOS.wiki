@@ -1,6 +1,6 @@
 In this tutorial you will learn how to compile your own FredOS floppy image from source.
 
-**## Windows ##**
+**Windows**
 To compile FredOS on Windows, follow these steps.
 
 Step 1: Install Cygwin. Make sure to select the nasm (Netwide Assembler) package during installation. Cygwin can be found at [cygwin.com](https://www.cygwin.com/)
