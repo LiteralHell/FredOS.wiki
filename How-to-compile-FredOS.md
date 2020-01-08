@@ -47,4 +47,5 @@ Step 7: Run FredOS in QEMU. Run this command: `qemu-system-i386 -fda myfirst.flp
 
 Good luck.
 
+
 Congratulations! You have compiled FredOS using NASM and ran FredOS in QEMU!
